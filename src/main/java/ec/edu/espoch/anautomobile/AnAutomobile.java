@@ -18,7 +18,7 @@ public class AnAutomobile {
         
         for (int i = 0; i < automobile.length; i++) {
             System.out.println(" Automobile "+ (i+1));
-            automobile[i].Imprimir();
+            automobile[i].print();
         }
     
         

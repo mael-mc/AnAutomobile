@@ -110,56 +110,8 @@ public class Automobile {
         return CurrentSpeed;
     }
 
-    
-    public void setCurrentSpeed(float CurrentSpeed) {
-        if (CurrentSpeed > MaximumSpeed) {
-            System.out.println("No exceder la velocidad maxima (" + MaximumSpeed + " km/h). Poner la velocidad maxima.");
-            this.CurrentSpeed = MaximumSpeed;
-        } else if (CurrentSpeed < 0) {
-            System.out.println("La velocidad no puede ser negativa. Ajuste de velocidad a 0.");
-            this.CurrentSpeed = 0;
-        } else {
-            this.CurrentSpeed = CurrentSpeed;
-        }
-    }
-    
-    
-    public void Accelerate(double increment) {
-        if (increment < 0) {
-            System.out.println("Reducir velocidad.");
-            return;
-        }
-        double newSpeed = this.CurrentSpeed + increment;
-        setCurrentSpeed((float) newSpeed);
-        System.out.println("Acelerado por " + increment + " km/h. Velocidad actual: " + this.CurrentSpeed + " km/h");
-    }
-    
-    
-    public void Brake() {
-        setCurrentSpeed(0);
-        System.out.println("Freno aplicado <- Velocidad actual: " + this.CurrentSpeed + " km/h");
-    }
-    
-    
-     public double EstimatedArrivalTime(double distanceKm) {
-        if (CurrentSpeed <= 0) {
-            System.out.println("Error.. la velocidad actual es ero por lo que no se puede calcular el tiempo de llegada");
-            return Double.POSITIVE_INFINITY;
-        }
-        return distanceKm / CurrentSpeed;
-    }
-     
-    public void Imprimir(){
-        System.out.println("Marca: "+Brand);
-        System.out.println("Modelo: "+Model);
-        System.out.println("Motor: "+Engine);
-        System.out.println("Tipo de Combustible: "+FuelType);
-        System.out.println("Tipo de Carro: "+CarType);
-        System.out.println("Numero de Puertas: "+NumberDoors);
-        System.out.println("Capacidad de Acientos: "+SeatingCapacity);
-        System.out.println("Velocidad Maxima: "+MaximumSpeed);
-        System.out.println("Color: "+Color);
-        System.out.println("Velocidad Actual: "+CurrentSpeed);
+    public void setCurrentSpeed(int CurrentSpeed) {
+        
     }
     
 }
